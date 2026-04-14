@@ -1,0 +1,77 @@
+@import url('https://fonts.googleapis.com/css2?family=Fredoka:wght@300..700&family=Lilita+One&family=Madimi+One&display=swap');
+
+html {
+    background-color: #000349;
+}
+
+body {
+    max-width: 420px;
+    margin: 40px auto;
+    padding: 24px;
+    background: #7bccfe;
+    border-radius: 16px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.12);
+    line-height: 1.5;
+}
+
+h1 {
+    text-align: center;
+    margin-top: 0;
+    font-family: "Fredoka", sans-serif;
+    font-size: 40px;
+    color: #000349;
+}
+
+input {
+    vertical-align: middle;
+}
+
+#mostraPassword {
+    border: 1px solid black;
+    border-radius: 8px;
+    width: 30px;
+    height: 30px;
+    padding: 0;
+    background-color: white;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    vertical-align: middle;
+}
+
+#nascosta {
+    width: 22px;
+    height: 22px;
+    display: block;
+}
+
+#confermaRegistraz {
+    border: 1px solid black;
+    border-radius: 8px;
+    width: 260px;
+    height: 30px;
+    padding: 0;
+    background-color: white;
+    cursor: pointer;
+    display: flex;
+    margin: 0 auto;
+    align-items: center;
+    justify-content: center;
+    vertical-align: middle;
+    font-weight: bold;
+    font-size: 16px;
+}
+
+input {
+    border: 1px solid black;
+    border-radius: 8px;
+    width: 150px;
+    height: 18px;
+    background-color: white;
+    cursor: text;
+    padding: 5px;
+    align-items: center;
+    vertical-align: middle;
+
+}
